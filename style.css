@@ -1,0 +1,127 @@
+:root {
+  --cor-fundo: #f7f7fb;
+  --cor-primaria: #2f3e9e;
+  --cor-primaria-escura: #212c73;
+  --cor-texto: #232336;
+  --cor-texto-suave: #5a5a72;
+  --cor-card: #ffffff;
+  --cor-borda: #e2e2ee;
+  --raio: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+.topo {
+  background: var(--cor-primaria);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.topo h1 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+}
+
+.subtitulo {
+  margin: 0;
+  color: #d9ddff;
+  font-size: 0.95rem;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  background: var(--cor-primaria-escura);
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: var(--raio);
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+.menu a:hover,
+.menu a.ativo {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.conteudo {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.conteudo h2 {
+  color: var(--cor-primaria-escura);
+  border-bottom: 2px solid var(--cor-borda);
+  padding-bottom: 8px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--cor-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 20px;
+  text-decoration: none;
+  color: var(--cor-texto);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(47, 62, 158, 0.15);
+}
+
+.card h3 {
+  margin: 0 0 6px 0;
+  color: var(--cor-primaria);
+}
+
+.card p {
+  margin: 0;
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+}
+
+.pagina-pessoal {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.pagina-pessoal h2 {
+  color: var(--cor-primaria-escura);
+}
+
+.rodape {
+  text-align: center;
+  padding: 20px;
+  color: var(--cor-texto-suave);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--cor-borda);
+  margin-top: 40px;
+}
